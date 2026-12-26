@@ -99,8 +99,8 @@ OECD도 [소비자제품안전 권고](https://legalinstruments.oecd.org/en/inst
 | [docs/design-history_KO.md](docs/design-history_KO.md) | 버전별로 고민한 내용 |
 | [docs/open-questions.md](docs/open-questions.md) | 알려진 오류, 빈칸, 다음 할 일(영문) |
 | [docs/story_KO.md](docs/story_KO.md) | 발표·영상·홈페이지용 이야기 순서와 대본 |
-| [assets/](assets) | 그림 8장(16:9, SVG·PNG, 한국어·영어) |
-| [docs/v0.9.8-plan_KO.md](docs/v0.9.8-plan_KO.md) | 다음 버전에서 고칠 내용 |
+| [assets/](assets) | 그림 11장(16:9, SVG·PNG, 한국어·영어) |
+| [docs/수정 계획.md](docs/%EC%88%98%EC%A0%95%20%EA%B3%84%ED%9A%8D.md) | 다음 버전에서 고칠 내용 |
 | [data/](data) | 코드표 CSV(한국어·영어) |
 | [examples/](examples) | 공개 리콜에 시험 적용한 결과 |
 | `python scripts/validate.py` | 코드표와 사례 검사 |

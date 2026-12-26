@@ -336,6 +336,101 @@ def severity(t, lang):
     return f
 
 
+def plan_overview(t, lang):
+    f = Figure(
+        t("v0.9.8: fifteen corrections in four groups", "v0.9.8에서 고칠 15건, 네 묶음"),
+        t("The 50 cause codes and 16 harm codes do not change.", "원인 코드 50개와 피해 코드 16개는 바뀌지 않습니다."),
+    )
+    for x, w, label in ((60, 440, t("What is wrong", "무엇이 문제인가")), (560, 290, t("Now", "지금")), (930, 290, t("After", "고친 뒤"))):
+        f.text(x + w / 2, 135, label, 24, MUTED, True, "middle")
+    rows = (
+        (4, t("Wrong place cited", "인용한 위치나 문서 이름"), "1, 2, 3, 8", t("ISO 5665, 3.4", "ISO 5665 3.4항"), t("3.1 and 3.17", "3.1항과 3.17항")),
+        (6, t("Source does not say it", "원문에서 확인되지 않는 근거"), "4, 5, 6, 7, 10, 11", t("“ISO 5665 severity”", "“ISO 5665 심각도”"), t("“Severity (0 to 5)”", "“심각도(0~5)”")),
+        (1, t("Name misspelled", "이름 표기"), "9", "M-SHELL", "M-SHEL"),
+        (4, t("Text contradicts itself", "문서 안에서 서로 다름"), "12, 13, 14, 15", t("“30 HF codes”", "“HF 코드 30개”"), t("50 codes", "50개")),
+    )
+    for i, (n, name, items, now, after) in enumerate(rows):
+        y = 155 + i * 124
+        f.box(60, y, 440, 106, PALE)
+        f.text(105, y + 66, n, 40, INK, True, "middle")
+        f.text(150, y + 46, name, 23, INK, True)
+        f.text(150, y + 80, t(f"No. {items}", f"{items}번"), 20, MUTED)
+        f.box(560, y, 290, 106)
+        f.text(705, y + 62, now, 24, INK, False, "middle")
+        f.box(930, y, 290, 106, DO_BG, DO)
+        f.text(1075, y + 62, after, 24, DO, True, "middle")
+        f.arrow((862, y + 53), (918, y + 53))
+    return f
+
+
+def plan_decisions(t, lang):
+    f = Figure(t("Three decisions to make first", "먼저 정할 세 가지"))
+    cards = (
+        (t("Highest severity|for strangulation?", "목 조임의|최고 심각도는?"),
+         t("One table says 5,|another says 4", "한 표에는 5,|다른 표에는 4"),
+         t("Use 5 in both", "둘 다 5로 맞춘다"),
+         t("With 4, the code table|has to change too", "4로 맞추면|코드표도 고쳐야 한다")),
+        (t("Add a table of severity|by body part?", "부위별 심각도 표를|만들까?"),
+         t("The text points to a|table that is not there", "규격서가 없는 표를|보라고 한다"),
+         t("Add it as Annex K", "부록 K로 만든다"),
+         t("Remove the reference|and leave it to v1.0", "참조 문장을 지우고|v1.0으로 미룬다")),
+        (t("Rename the|database columns?", "DB 열 이름을|바꿀까?"),
+         t("iso5665_severity looks|like an ISO scale", "iso5665_severity라서|ISO 척도로 보인다"),
+         t("Keep, and explain", "두고 설명을 단다"),
+         t("Rename, and check every|system that uses them", "이름을 바꾸고, 쓰는|시스템도 점검한다")),
+    )
+    for i, (q, now, pick, other) in enumerate(cards):
+        x = 60 + i * 395
+        f.box(x, 115, 370, 540)
+        f.text(x + 24, 160, i + 1, 32, INK, True)
+        f.text(x + 60, 158, q, 24, INK, True)
+        f.text(x + 24, 255, t("Now", "지금"), 20, MUTED, True)
+        f.text(x + 24, 288, now, 23)
+        f.box(x + 16, 355, 338, 104, DO_BG, DO)
+        f.text(x + 34, 390, t("Proposal", "제안"), 20, DO, True)
+        f.text(x + 34, 430, pick, 26, DO, True)
+        f.text(x + 24, 515, t("The other way", "다르게 정하면"), 20, MUTED, True)
+        f.text(x + 24, 548, other, 23)
+    return f
+
+
+def plan_steps(t, lang):
+    f = Figure(
+        t("How v0.9.8 will be made", "v0.9.8 작업 순서"),
+        t("Work has not started. It begins once step 1 is settled.", "아직 시작하지 않았습니다. 1번을 정하면 시작합니다."),
+    )
+    steps = (
+        (t("Decide", "정한다"), t("Three|questions", "세 가지|질문")),
+        (t("Correct", "고친다"), t("Items|1 to 14", "1번부터|14번까지")),
+        (t("Add", "만든다"), t("Annex K,|item 15", "부록 K와|15번")),
+        (t("Check", "확인한다"), t("Against the|sources", "원문과|다시 대조")),
+        (t("Publish", "공개한다"), t("Version|number too", "버전 표기도|함께 변경")),
+    )
+    for i, (head, body) in enumerate(steps):
+        x = 60 + i * 240
+        f.box(x, 130, 200, 190, DO_BG if i else "#FFFFFF", DO, dash=i == 0)
+        f.text(x + 20, 176, i + 1, 28, DO, True)
+        f.text(x + 50, 175, head, 26, INK, True)
+        f.text(x + 20, 232, body, 23)
+        if i:
+            f.arrow((x - 34, 225), (x - 8, 225))
+    f.text(60, 405, t("Where it fits", "버전별로 하는 일"), 28, INK, True)
+    versions = (
+        ("v0.9.7", t("Published", "공개됨"), t("Errors are listed", "알려진 오류를 함께 공개")),
+        ("v0.9.8", t("Later", "나중에"), t("Text only, same codes", "문서만 수정, 코드는 그대로")),
+        ("v1.0", t("After that", "그다음"), t("New codes and caps", "코드 추가, 심각도 상한 조정")),
+    )
+    for i, (ver, state, body) in enumerate(versions):
+        x = 60 + i * 400
+        f.box(x, 440, 360, 170, PALE if i == 0 else "#FFFFFF", INK if i == 0 else MUTED, dash=i > 0)
+        f.text(x + 24, 492, ver, 30, INK, True)
+        f.text(x + 336, 490, state, 21, MUTED, True, "end")
+        f.text(x + 24, 555, body, 23)
+        if i:
+            f.arrow((x - 34, 525), (x - 8, 525))
+    return f
+
+
 FIGURES = {
     "01-concept": concept,
     "02-why-two-codes": why_two,
@@ -345,6 +440,9 @@ FIGURES = {
     "06-cross-table": cross_table,
     "07-severity": severity,
     "08-history": history,
+    "09-plan-overview": plan_overview,
+    "10-plan-decisions": plan_decisions,
+    "11-plan-steps": plan_steps,
 }
 
 if __name__ == "__main__":

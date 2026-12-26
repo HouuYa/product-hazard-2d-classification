@@ -19,7 +19,7 @@ bash scripts/export_png.sh        # SVG를 PNG로 내보내기 (Chrome, npm 필�
 | 코드 | `data/*.csv` | README의 개수, 그림 |
 | 분류 규칙 | `docs/coding-rules.md` | README, 그림 04 |
 | 설계 이유와 출처 | `docs/design-history*.md` | README의 결정 표 |
-| 다음 버전에서 고칠 내용 | `docs/v0.9.8-plan*.md` | `docs/open-questions.md` |
+| 다음 버전에서 고칠 내용 | `docs/수정 계획.md`, `docs/v0.9.8-plan.md` | `docs/open-questions.md` |
 | 발표·영상 대본 | `docs/story*.md` | |
 | 그림 | `scripts/build_figures.py` | `assets/`는 직접 고치지 않음 |
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" lang="ko"><title>v0.9.8에서 고칠 15건, 네 묶음</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566073"/></marker></defs><rect width="1280" height="720" fill="#FFFFFF"/><text x="60" y="74" font-size="36" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">v0.9.8에서 고칠 15건, 네 묶음</text>
+<text x="60" y="690" font-size="19" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">원인 코드 50개와 피해 코드 16개는 바뀌지 않습니다.</text>
+<text x="280.0" y="135" font-size="24" fill="#566073" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">무엇이 문제인가</text>
+<text x="705.0" y="135" font-size="24" fill="#566073" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">지금</text>
+<text x="1075.0" y="135" font-size="24" fill="#566073" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">고친 뒤</text>
+<rect x="60" y="155" width="440" height="106" rx="12" fill="#F1F4F8" stroke="#CBD3DF" stroke-width="2"/>
+<text x="105" y="221" font-size="40" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">4</text>
+<text x="150" y="201" font-size="23" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">인용한 위치나 문서 이름</text>
+<text x="150" y="235" font-size="20" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1, 2, 3, 8번</text>
+<rect x="560" y="155" width="290" height="106" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<text x="705" y="217" font-size="24" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">ISO 5665 3.4항</text>
+<rect x="930" y="155" width="290" height="106" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="1075" y="217" font-size="24" fill="#25694A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3.1항과 3.17항</text>
+<path d="M862 208 L918 208" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="279" width="440" height="106" rx="12" fill="#F1F4F8" stroke="#CBD3DF" stroke-width="2"/>
+<text x="105" y="345" font-size="40" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">6</text>
+<text x="150" y="325" font-size="23" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">원문에서 확인되지 않는 근거</text>
+<text x="150" y="359" font-size="20" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">4, 5, 6, 7, 10, 11번</text>
+<rect x="560" y="279" width="290" height="106" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<text x="705" y="341" font-size="24" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">“ISO 5665 심각도”</text>
+<rect x="930" y="279" width="290" height="106" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="1075" y="341" font-size="24" fill="#25694A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">“심각도(0~5)”</text>
+<path d="M862 332 L918 332" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="403" width="440" height="106" rx="12" fill="#F1F4F8" stroke="#CBD3DF" stroke-width="2"/>
+<text x="105" y="469" font-size="40" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<text x="150" y="449" font-size="23" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">이름 표기</text>
+<text x="150" y="483" font-size="20" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">9번</text>
+<rect x="560" y="403" width="290" height="106" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<text x="705" y="465" font-size="24" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">M-SHELL</text>
+<rect x="930" y="403" width="290" height="106" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="1075" y="465" font-size="24" fill="#25694A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">M-SHEL</text>
+<path d="M862 456 L918 456" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="527" width="440" height="106" rx="12" fill="#F1F4F8" stroke="#CBD3DF" stroke-width="2"/>
+<text x="105" y="593" font-size="40" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">4</text>
+<text x="150" y="573" font-size="23" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">문서 안에서 서로 다름</text>
+<text x="150" y="607" font-size="20" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">12, 13, 14, 15번</text>
+<rect x="560" y="527" width="290" height="106" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<text x="705" y="589" font-size="24" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">“HF 코드 30개”</text>
+<rect x="930" y="527" width="290" height="106" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="1075" y="589" font-size="24" fill="#25694A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">50개</text>
+<path d="M862 580 L918 580" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/></svg>

@@ -99,7 +99,7 @@ It builds on published work rather than starting from zero: the M-SHEL analysis 
 | [docs/design-history.md](docs/design-history.md) | The thinking behind the codes, version by version |
 | [docs/open-questions.md](docs/open-questions.md) | Known errors, gaps and next steps |
 | [docs/story.md](docs/story.md) | Running order and script for slides, a video or a web page |
-| [assets/](assets) | Eight figures, 16:9, SVG and PNG, English and Korean |
+| [assets/](assets) | Eleven figures, 16:9, SVG and PNG, English and Korean |
 | [docs/v0.9.8-plan.md](docs/v0.9.8-plan.md) | What the next version will correct |
 | [data/](data) | Both code tables as CSV, English and Korean |
 | [examples/](examples) | Public recalls coded as a test |

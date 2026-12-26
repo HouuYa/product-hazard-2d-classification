@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" lang="ko"><title>먼저 정할 세 가지</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566073"/></marker></defs><rect width="1280" height="720" fill="#FFFFFF"/><text x="60" y="74" font-size="36" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">먼저 정할 세 가지</text>
+<rect x="60" y="115" width="370" height="540" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<text x="84" y="160" font-size="32" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<text x="120" y="158" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">목 조임의</text>
+<text x="120" y="190" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">최고 심각도는?</text>
+<text x="84" y="255" font-size="20" fill="#566073" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">지금</text>
+<text x="84" y="288" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">한 표에는 5,</text>
+<text x="84" y="319" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">다른 표에는 4</text>
+<rect x="76" y="355" width="338" height="104" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="94" y="390" font-size="20" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">제안</text>
+<text x="94" y="430" font-size="26" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">둘 다 5로 맞춘다</text>
+<text x="84" y="515" font-size="20" fill="#566073" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">다르게 정하면</text>
+<text x="84" y="548" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">4로 맞추면</text>
+<text x="84" y="579" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">코드표도 고쳐야 한다</text>
+<rect x="455" y="115" width="370" height="540" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<text x="479" y="160" font-size="32" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<text x="515" y="158" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">부위별 심각도 표를</text>
+<text x="515" y="190" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">만들까?</text>
+<text x="479" y="255" font-size="20" fill="#566073" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">지금</text>
+<text x="479" y="288" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">규격서가 없는 표를</text>
+<text x="479" y="319" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">보라고 한다</text>
+<rect x="471" y="355" width="338" height="104" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="489" y="390" font-size="20" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">제안</text>
+<text x="489" y="430" font-size="26" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">부록 K로 만든다</text>
+<text x="479" y="515" font-size="20" fill="#566073" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">다르게 정하면</text>
+<text x="479" y="548" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">참조 문장을 지우고</text>
+<text x="479" y="579" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">v1.0으로 미룬다</text>
+<rect x="850" y="115" width="370" height="540" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<text x="874" y="160" font-size="32" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3</text>
+<text x="910" y="158" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">DB 열 이름을</text>
+<text x="910" y="190" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">바꿀까?</text>
+<text x="874" y="255" font-size="20" fill="#566073" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">지금</text>
+<text x="874" y="288" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">iso5665_severity라서</text>
+<text x="874" y="319" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">ISO 척도로 보인다</text>
+<rect x="866" y="355" width="338" height="104" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="884" y="390" font-size="20" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">제안</text>
+<text x="884" y="430" font-size="26" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">두고 설명을 단다</text>
+<text x="874" y="515" font-size="20" fill="#566073" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">다르게 정하면</text>
+<text x="874" y="548" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">이름을 바꾸고, 쓰는</text>
+<text x="874" y="579" font-size="23" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">시스템도 점검한다</text></svg>
