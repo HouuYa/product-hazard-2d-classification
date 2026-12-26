@@ -12,7 +12,7 @@ Seven rules, taken from the v0.9.7 specification.
 
 ## Severity scale
 
-This 0 to 5 scale is this project's own. It was compiled from the METI handbook and EU and UK practice.
+This 0 to 5 scale is this project's own. Its starting point is the four levels in the EU guidelines (EU) 2019/417 and the five ranks in Japan's METI handbook. Both put death and permanent disability in one top level. Here death has its own level, 5.
 
 | Level | Meaning |
 |---|---|

@@ -48,6 +48,8 @@ The left side is a cause. The right side is a harm. Putting both in one list mak
 
 **Physical harm only → psychological, economic and property harm too.** Added in version 0.4. The criteria for psychological harm are still weak, see [open questions](open-questions.md).
 
+**One top severity level → death on its own.** EU and Japanese scales place death and permanent disability together at the top. So that deaths can be counted separately, level 5 is death and level 4 is life-threatening injury or permanent disability.
+
 **Actual harm → the foreseeable worst case.** A near miss with a fatal potential should not look harmless in the data.
 
 ## What each source gave
