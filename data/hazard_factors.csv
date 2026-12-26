@@ -1,0 +1,51 @@
+code,mshel_element,group,name_en,name_ko,definition_en,definition_ko
+HF.H.ELEC.NPC,H,ELEC,Missing protection circuit,보호회로 부재,"No protection against overcurrent or overcharge, or the protection does not work",과전류·과충전 방지 회로 없거나 오작동
+HF.H.ELEC.INS,H,ELEC,Insulation failure,절연 불량,"Defective insulation between wires or parts, causing leakage or shock",전선·부품 간 절연 결함으로 누전·감전
+HF.H.ELEC.OHT,H,ELEC,Overheating by design,과열 설계 결함,Insufficient heat dissipation or no thermal management,"방열 설계 부족, 열관리 시스템 부재"
+HF.H.ELEC.BAT,H,ELEC,Battery defect,배터리 결함,Poor cell quality or electrolyte leakage,"배터리 셀 품질 불량, 전해액 누출"
+HF.H.ELEC.SCORCH,H,ELEC,Non-fire thermal event,비화재 열적 사고,"Scorching, charring or sparking that did not develop into a fire","그을음, 탄화, 스파크 등 화재에 이르지 않은 열적 손상"
+HF.H.PHY.SMALL,H,PHY,Small part,소형 부품,Contains a small part that a child can swallow or inhale,어린이 삼킴·흡입 위험의 소형 부품 포함
+HF.H.PHY.CORD,H,PHY,Cord or string,코드/끈 위험,Cord or string that can strangle a child,어린이 목 조임 위험의 끈·코드류
+HF.H.PHY.FRAC,H,PHY,Breakage or fragments,파손·파편,Can break on impact and produce sharp fragments,충격 시 날카로운 파편 생성 가능
+HF.H.PHY.SHARP,H,PHY,Sharp edge,날카로운 엣지,Sharp edge or protrusion on the product surface,제품 표면 날카로운 모서리·돌출부
+HF.H.PHY.MAG,H,PHY,Strong magnet,강력 자석,High-powered magnet that can damage organs if swallowed,고강도 자석 삼킴 시 장기 손상
+HF.H.PHY.WATER,H,PHY,Buoyancy or waterproofing defect,방수·부력 결함,Defective buoyancy or waterproofing in a product used in water,수상 제품의 부력·방수 설계 결함
+HF.H.CHEM.LEAD,H,CHEM,Lead,납 함유,Lead above the safety limit,안전기준 초과 납 검출
+HF.H.CHEM.PHTH,H,CHEM,Phthalates,프탈레이트,Phthalates above the limit in a children's product,어린이제품 내 프탈레이트 기준 초과
+HF.H.CHEM.FORM,H,CHEM,Formaldehyde,포름알데히드,Formaldehyde or other harmful VOCs above the limit,포름알데히드 등 유해 VOC 기준 초과
+HF.H.CHEM.FRAG,H,CHEM,Harmful fragrance,유해 향료,Synthetic fragrance ingredient prohibited in the EU,EU 금지 합성 향료 성분 초과
+HF.H.CHEM.HEAVY,H,CHEM,Other heavy metals,중금속 (기타),"Cadmium, nickel and similar metals above the limit in jewellery or toys",카드뮴·니켈·납 등 장신구·완구 초과
+HF.H.CHEM.SCCP,H,CHEM,Short-chain chlorinated paraffins,단쇄 염화파라핀,SCCPs or similar persistent harmful substances,SCCP 등 환경 잔류성 유해물질
+HF.H.CHEM.ETC,H,CHEM,Other harmful substance,기타 유해물질,PCBs or other restricted substances above the limit,"PCB, 기타 제한 물질 초과"
+HF.H.SW.ALGO,H,SW,Algorithm error,알고리즘 오류,Physical hazard from malfunction or misjudgement of AI or an algorithm built into the product,제품 내장 AI/알고리즘의 오작동·오판단으로 인한 물리적 위해
+HF.H.SW.FW,H,SW,Firmware defect,펌웨어 결함,Hazard from a bug or failed update in control firmware,제품 제어 펌웨어의 버그·업데이트 오류로 인한 위해
+HF.H.SW.UPDATE,H,SW,Defect after update,업데이트 후 결함,Malfunction that appears after an over-the-air update or further model training,OTA 업데이트·학습 이후 발생한 기능 이상
+HF.S.QC,S,QC,Inadequate quality inspection,품질검수 미비,Inspection criteria for parts or finished products are missing or insufficient,부품·완제품 품질 검수 기준 미비
+HF.S.PROC,S,PROC,Manufacturing process deviation,제조공정 절차 위반,"Departure from standard operating procedures, or faulty assembly","생산 현장의 표준 작업 절차(SOP) 이탈, 조립 불량"
+HF.S.INTL.ABS,S,INTL,International standard absent,국제표준 부재,"No international standard (ISO, IEC, etc.) applies to the product","해당 제품에 적용 가능한 국제 표준(ISO, IEC 등)이 존재하지 않는 상태"
+HF.S.INTL.DEF,S,INTL,International standard insufficient,국제표준 미흡,An international standard exists but does not sufficiently cover the hazard,국제 표준이 존재하나 해당 위해를 충분히 커버하지 못하는 상태
+HF.S.NATL.ABS,S,NATL,National standard absent,국내표준 부재,No national safety requirement exists,국내 안전기준(KC 인증 등)이 존재하지 않는 상태
+HF.S.NATL.DEF,S,NATL,National standard insufficient,국내표준 미흡,A national requirement exists but does not sufficiently cover the hazard,국내 안전기준이 존재하나 위해를 충분히 커버하지 못하는 상태
+HF.S.CORP.ABS,S,CORP,Company rule absent,내부규정 부재,The manufacturer has no internal safety rule,제조사 내부 안전 규정이 없는 상태
+HF.S.CORP.DEF,S,CORP,Company rule insufficient,내부규정 미흡,An internal safety rule exists but is insufficient,내부 안전 규정이 존재하나 불충분한 상태
+HF.S.INFO,S,INFO,Insufficient safety information,안전정보 부족,"Warnings, instructions, precautions or labels are inadequate","경고문, 사용설명서, 주의사항, 라벨 등 소비자 안전정보 부족"
+HF.S.ALGO,S,ALGO,Algorithm safety verification lacking,알고리즘 안전 검증 미비,Procedures or criteria for verifying AI or software safety are absent or insufficient,AI·SW 안전성 검증 절차·기준이 부재하거나 미흡한 상태
+HF.M.DES,M,DES,Design deficiency,설계결함,Design does not meet safety requirements; focus is on the design-review process,안전기준 미충족 설계(불량)
+HF.M.QMS,M,QMS,Quality management system deficiency,품질관리체계 결함,System-wide weakness in quality management,품질관리 시스템(QMS) 전반의 체계 부재
+HF.M.REG.ILLEGAL,M,REG,Intentional breach of legal certification,법적 인증 고의 위반(불법),Illegal product that intentionally breaches a legal certification procedure,"법적 인증 절차(KC 인증, CE 마킹 등)를 고의로 위반한 불법 제품"
+HF.M.REG.UNMANAGED,M,REG,Product outside regulatory scope,비관리대상 제품,"Product not covered by the current safety control scheme, so not certified or managed",현행 안전관리 대상에 포함되지 않아 인증·관리가 이루어지지 않는 제품
+HF.M.VIOL,M,VIOL,Intentional breach of company rules,내부규정 고의 위반,Internal safety rules known but intentionally breached,내부 안전 규정을 인지하면서도 고의로 위반
+HF.E.THERM,E,THERM,Temperature or heat,온도·열 환경,"Temperature conditions trigger the hazard, e.g. battery thermal runaway in heat",고온 환경에서의 배터리 열폭주 등 온도 요인
+HF.E.MOIST,E,MOIST,Humidity or moisture,습도·수분 환경,Moisture or flooding triggers an electrical or material failure,습기·침수로 인한 전기·재료 결함 촉발
+HF.E.USE,E,USE,Conditions of use,사용 환경 결함,Performance degrades in confined spaces or under overload,협소 공간·과부하 환경에서의 제품 성능 저하
+HF.L0.CHILD,L0,CHILD,Misuse by a child,어린이 오용,Age-inappropriate use or foreseeable misuse by a child,"연령 부적합 사용, 어린이의 예견가능 오용"
+HF.L0.MISUSE,L0,MISUSE,Misuse by an adult consumer,일반소비자 오용,Foreseeable unintended misuse by a general adult consumer,성인 일반소비자의 예견가능 비의도적 오용
+HF.L0.ELDERLY,L0,ELDERLY,Misuse by an older or frail person,노약자 오용,Foreseeable misuse by an older or physically weaker consumer,고령자·체력 약화 소비자의 예견가능 오용
+HF.L0.DISABLED,L0,DISABLED,Misuse by a person with a disability,장애인 오용,Foreseeable misuse by a consumer with a disability,장애를 가진 소비자의 예견가능 오용
+HF.L1.GUARD,L1,GUARD,Lack of guardian supervision,보호자 감독 소홀,No supervision by a guardian during use of a children's product,어린이 제품 보호자 감독 부재
+HF.L1.MFR,L1,MFR,Manufacturer,제조사 결함,OEM/ODM manufacturer gives no safety information or ships defective goods,OEM/ODM 제조사의 안전정보 미제공 또는 불량품 출하
+HF.L1.IMP,L1,IMP,Importer,수입자 결함,Importer does not check national requirements or ensure conformity,수입자가 국내 안전기준 확인·적합성 확보를 이행하지 않음
+HF.L1.AGENT,L1,AGENT,Purchasing agent,구매대행 결함,Purchasing agent brokers uncertified or unmanaged products,구매대행업자가 미인증·비관리 제품을 중개
+HF.L1.DIST,L1,DIST,Distributor,유통사 결함,"Improper storage or transport, or safety information not passed on","유통 과정 보관·운송 부적절, 안전정보 미전달"
+HF.L1.RETAIL,L1,RETAIL,Retailer,판매자 결함,Final seller gives no safety information or keeps selling a recalled product,"최종 판매자의 안전정보 미제공, 리콜 대상 제품 계속 판매"
+HF.UNKNOWN,UNKNOWN,,Cause not identified,원인 미확인,"Under investigation, or the cause has not been identified",조사 중이거나 원인 미특정

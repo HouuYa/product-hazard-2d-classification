@@ -1,0 +1,17 @@
+code,group,name_en,name_ko,definition_en,definition_ko,severity_min,severity_max,eu_safety_gate_draft
+DT.THERMAL.FIRE,THERMAL,Fire or explosion,화재/폭발,"Fire, explosion or combustion damage","화재 발생, 폭발, 연소 피해",4,5,Fire
+DT.THERMAL.BURN,THERMAL,Burn,화상,"Burn from heat, chemicals or electricity",열·화학·전기에 의한 화상,2,4,Fire (thermal)
+DT.ELECTRIC.SHOCK,ELECTRIC,Electric shock,감전,Electric shock incident,전기 감전 사고,3,4,Electric Shock
+DT.MECHANICAL.INJ,MECHANICAL,Mechanical injury,기계적 상해,"Cuts, punctures, entrapment or injury from fragments","베임, 찔림, 끼임, 파편에 의한 부상",2,3,Injuries
+DT.MECHANICAL.FALL,MECHANICAL,Fall or tip-over,낙상/전도,Fall or tip-over caused by a product defect,"제품 결함으로 인한 낙상, 전도",1,3,Injuries (fall)
+DT.ASPHYX.CHOKE,ASPHYX,Choking or ingestion,질식/삼킴,Swallowed foreign object or blocked airway,"이물질 삼킴, 기도 막힘",3,5,Choking
+DT.ASPHYX.STRANG,ASPHYX,Strangulation,목 조임,Strangulation by a string or cord,끈·코드류 목 조임,3,5,Strangulation
+DT.ASPHYX.DROWN,ASPHYX,Drowning,익사,Drowning caused by a defect in a water product,수상 제품 결함으로 인한 익사,4,5,Drowning
+DT.CHEMICAL.POISON,CHEMICAL,Poisoning or exposure,중독/유해물질 노출,"Inhalation, ingestion or skin contact with a harmful chemical",유해화학물질 흡입·섭취·피부 접촉,2,4,Chemical
+DT.CHEMICAL.ENV,CHEMICAL,Environmental damage,환경 피해,RoHS violation or release of pollutants,"RoHS 위반, 환경 오염 물질 방출",0,2,Environmental
+DT.BODY.DEATH,BODY,Death,사망,Death caused by the incident,사고로 인한 사망,5,5,Injuries (Fatal)
+DT.BODY.SENSE,BODY,Hearing or sight damage,청각·시각 손상,Hearing or sight damage from noise or excessive light,소음·과도한 빛에 의한 청각·시각 피해,1,3,Damage to hearing/sight
+DT.NON-PHYS.PSYCH,NON-PHYS,Psychological harm,심리적 피해,"Mental shock, including cognitive or psychological manipulation by an AI algorithm","정신적 충격, AI 알고리즘에 의한 인지적·심리적 조작 포함",1,3,
+DT.NON-PHYS.ECON,NON-PHYS,Economic loss,경제적 피해,Economic loss without physical harm,신체 피해 없는 경제적 손실,0,1,
+DT.NON-PHYS.PROP,NON-PHYS,Property damage,재산 피해,Property loss without injury,인명 피해 없는 재산 손실,0,2,Property damage
+DT.OTHER.NEARMI,OTHER,Near miss,아차사고,Incident that stopped just before harm occurred,피해 발생 직전 중단된 사고,0,1,
