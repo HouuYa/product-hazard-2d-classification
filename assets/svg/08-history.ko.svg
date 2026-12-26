@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" lang="ko"><title>원인 코드는 이렇게 늘었다</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566073"/></marker></defs><rect width="1280" height="720" fill="#FFFFFF"/><text x="60" y="74" font-size="36" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">원인 코드는 이렇게 늘었다</text>
+<text x="60" y="690" font-size="19" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">막대는 원인 코드 개수입니다. 모두 2026년 버전입니다.</text>
+<path d="M60 500H1220" stroke="#CBD3DF" stroke-width="2"/>
+<rect x="90" y="391" width="115" height="109" rx="4" fill="#1D5CA6"/>
+<text x="147" y="377" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">17</text>
+<text x="147" y="538" font-size="25" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">v0.2</text>
+<text x="147" y="568" font-size="20" fill="#566073" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2.23</text>
+<text x="147" y="608" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">원인과 피해를</text>
+<text x="147" y="636" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">두 목록으로</text>
+<rect x="287" y="366" width="115" height="134" rx="4" fill="#1D5CA6"/>
+<text x="344" y="352" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">21</text>
+<text x="344" y="538" font-size="25" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">v0.3</text>
+<text x="344" y="568" font-size="20" fill="#566073" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2.24</text>
+<text x="344" y="608" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">화학물질,</text>
+<text x="344" y="636" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">물놀이 제품</text>
+<rect x="484" y="308" width="115" height="192" rx="4" fill="#1D5CA6"/>
+<text x="541" y="294" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">30</text>
+<text x="541" y="538" font-size="25" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">v0.4</text>
+<text x="541" y="568" font-size="20" fill="#566073" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2.27</text>
+<text x="541" y="608" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">M-SHEL로</text>
+<text x="541" y="636" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">재설계</text>
+<rect x="681" y="206" width="115" height="294" rx="4" fill="#1D5CA6"/>
+<text x="738" y="192" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">46</text>
+<text x="738" y="538" font-size="25" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">v0.9</text>
+<text x="738" y="568" font-size="20" fill="#566073" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3.4</text>
+<text x="738" y="608" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">소프트웨어,</text>
+<text x="738" y="636" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">기준의 상태</text>
+<rect x="878" y="180" width="115" height="320" rx="4" fill="#1D5CA6"/>
+<text x="935" y="166" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">50</text>
+<text x="935" y="538" font-size="25" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">v0.9.2</text>
+<text x="935" y="568" font-size="20" fill="#566073" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3월</text>
+<text x="935" y="608" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">“판매자”를</text>
+<text x="935" y="636" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">다섯으로</text>
+<rect x="1075" y="180" width="115" height="320" rx="4" fill="#1D5CA6"/>
+<text x="1132" y="166" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">50</text>
+<text x="1132" y="538" font-size="25" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">v0.9.7</text>
+<text x="1132" y="568" font-size="20" fill="#566073" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">4.27</text>
+<text x="1132" y="608" font-size="21" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">현재 버전</text></svg>

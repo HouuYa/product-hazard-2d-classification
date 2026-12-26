@@ -6,24 +6,19 @@
 
 If a car crashes because its brakes failed, "brake failure" is the cause and "crash" is the result. Most accident statistics keep only one of the two, or mix them in one list. This system keeps both, as a pair.
 
-| | Question | Example |
-|---|---|---|
-| **HF**, Hazard Factor | *Why* did it happen? | `HF.H.ELEC.BAT` battery defect |
-| **DT**, Damage Type | *What* harm followed? | `DT.THERMAL.FIRE` fire or explosion |
+<img src="assets/png/01-concept.en.png" alt="Two questions per accident: why it happened (cause, 50 codes) and what harm followed (harm, 16 codes). Brake failure and crash; battery defect and fire" width="100%">
 
 ## Why two codes?
 
 The same harm can need very different action. Take three fires:
 
-| Harm | Cause | What has to change |
-|---|---|---|
-| Fire | `HF.H.ELEC.BAT` battery defect | the product |
-| Fire | `HF.S.NATL.ABS` no national standard exists | the standard |
-| Fire | `HF.S.INFO` missing warnings | the instructions |
+<img src="assets/png/02-why-two-codes.en.png" alt="Three fires with three causes: a battery defect means changing the product, a missing standard means changing the standard, missing warnings mean changing the instructions" width="100%">
 
 A harm code alone counts three fires. The pair shows who has to fix what.
 
 ## The codes at a glance
+
+<img src="assets/png/03-code-map.en.png" alt="Map of the 50 cause codes and 16 harm codes, with the number in each family" width="100%">
 
 **Six families of cause, plus "unknown"** (50 codes, [full table](data/hazard_factors.csv))
 
@@ -43,6 +38,12 @@ Thermal · Electric · Mechanical · Choking, strangulation and drowning · Chem
 
 **Read a code like an address.** `HF.H.ELEC.BAT` = cause → hardware → electrical → battery.
 
+## How to code an accident
+
+<img src="assets/png/04-how-to-code.en.png" alt="1 read the report, 2 choose the cause, 3 if it is a person code add a management code, 4 choose the harm, 5 rate severity, 6 a person approves" width="100%">
+
+The full rules are in [coding-rules.md](docs/coding-rules.md).
+
 ## One real example
 
 A 2024 US recall of [magnetic wireless power banks](https://www.cpsc.gov/Recalls/2024/Baseus-Magnetic-Wireless-Charging-Power-Banks-Recalled-Due-to-Fire-Hazard-Imported-by-Shenzhen-Baseus-Technology): the lithium-ion battery can overheat, with 39 fires and 13 burn injuries reported.
@@ -55,15 +56,32 @@ Harm   DT.THERMAL.FIRE    fire or explosion         (primary)
        DT.NON-PHYS.PROP   property damage
 ```
 
-[Twenty public recalls](examples/public_recalls.csv) are coded the same way, including the ones the system does **not** handle well yet.
+[Twenty public recalls](examples/public_recalls.csv) are coded the same way, including the ones the system does **not** handle well yet. Laid over each other, main cause and main harm look like this:
+
+<img src="assets/png/06-cross-table.en.png" alt="Cross table of main cause and main harm for 20 recalls. The largest cell, with 4, is physical product defects leading to choking or drowning" width="100%">
 
 ## Where it is used
+
+<img src="assets/png/05-from-reports-to-action.en.png" alt="Overseas recalls, early signs of accidents and, as a plan, call-centre reports are coded by cause and harm, which points to fixing the product, the standard, the warnings or illegal sales" width="100%">
 
 | Use | Status |
 |---|---|
 | Collecting overseas recall information | In use |
 | Collecting early signs of consumer accidents from social media and similar sources | In use |
 | Classifying accidents reported to an AI call centre | Planned |
+
+## Choices behind the design
+
+| Question | Choice | Reason |
+|---|---|---|
+| Can "user error" be the cause? | Never alone. It is paired with a management code | Blaming the user ends the investigation |
+| Is one "inadequate standard" code enough? | Absent and insufficient are separate, at international, national and company level | Writing a new standard and amending an old one are different jobs |
+| Should death share a level with permanent disability? | No. Death is level 5, permanent disability level 4 | Fatal accidents should be visible on their own |
+| Where do software faults go? | They have their own cause codes | An update can make a product unsafe after it is sold |
+
+<img src="assets/png/07-severity.en.png" alt="The EU regulation and the Japanese METI handbook place death and permanent disability in the same level. PHICS gives death its own level, 5" width="100%">
+
+[The design history](docs/design-history.md) follows these decisions version by version.
 
 ## Goal: an international standard
 
@@ -80,6 +98,8 @@ It builds on published work rather than starting from zero: the M-SHEL analysis 
 | [docs/coding-rules.md](docs/coding-rules.md) | How to code an accident, in seven rules |
 | [docs/design-history.md](docs/design-history.md) | The thinking behind the codes, version by version |
 | [docs/open-questions.md](docs/open-questions.md) | Known errors, gaps and next steps |
+| [docs/story.md](docs/story.md) | Running order and script for slides, a video or a web page |
+| [assets/](assets) | Eight figures, 16:9, SVG and PNG, English and Korean |
 | [data/](data) | Both code tables as CSV, English and Korean |
 | [examples/](examples) | Public recalls coded as a test |
 | `python scripts/validate.py` | Checks the tables and the examples |

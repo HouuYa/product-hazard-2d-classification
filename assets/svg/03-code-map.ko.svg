@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" lang="ko"><title>원인 코드 50개 × 피해 코드 16개</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566073"/></marker></defs><rect width="1280" height="720" fill="#FFFFFF"/><text x="60" y="74" font-size="36" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">원인 코드 50개 × 피해 코드 16개</text>
+<text x="60" y="690" font-size="19" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">코드는 주소처럼 읽습니다. HF.H.ELEC.BAT = 원인, 하드웨어, 전기, 배터리</text>
+<text x="60" y="135" font-size="28" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">원인 (HF)</text>
+<text x="720" y="135" font-size="28" fill="#B8421A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">피해 (DT)</text>
+<text x="60" y="178" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">H</text>
+<text x="205" y="178" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">제품 자체</text>
+<text x="560" y="178" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">21</text>
+<rect x="205" y="190" width="355" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="252" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">S</text>
+<text x="205" y="252" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">기준과 절차</text>
+<text x="560" y="252" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">10</text>
+<rect x="205" y="264" width="169" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="326" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">M</text>
+<text x="205" y="326" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">관리</text>
+<text x="560" y="326" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">5</text>
+<rect x="205" y="338" width="85" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="400" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">E</text>
+<text x="205" y="400" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">사용 환경</text>
+<text x="560" y="400" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3</text>
+<rect x="205" y="412" width="51" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="474" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">L0</text>
+<text x="205" y="474" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">사용자</text>
+<text x="560" y="474" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">4</text>
+<rect x="205" y="486" width="68" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="548" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">L1</text>
+<text x="205" y="548" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">관련자</text>
+<text x="560" y="548" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">6</text>
+<rect x="205" y="560" width="101" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="622" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">UNKNOWN</text>
+<text x="205" y="622" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">아직 밝혀지지 않음</text>
+<text x="560" y="622" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<rect x="205" y="634" width="17" height="10" rx="2" fill="#1D5CA6"/>
+<text x="720" y="178" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">THERMAL</text>
+<text x="865" y="178" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">화재·화상</text>
+<text x="1220" y="178" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<rect x="865" y="190" width="34" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="243" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">ELECTRIC</text>
+<text x="865" y="243" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">감전</text>
+<text x="1220" y="243" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<rect x="865" y="255" width="17" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="308" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">MECHANICAL</text>
+<text x="865" y="308" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">상해·낙상</text>
+<text x="1220" y="308" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<rect x="865" y="320" width="34" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="373" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">ASPHYX</text>
+<text x="865" y="373" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">질식·익사</text>
+<text x="1220" y="373" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3</text>
+<rect x="865" y="385" width="51" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="438" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">CHEMICAL</text>
+<text x="865" y="438" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">중독·환경</text>
+<text x="1220" y="438" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<rect x="865" y="450" width="34" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="503" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">BODY</text>
+<text x="865" y="503" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">사망·청각·시각</text>
+<text x="1220" y="503" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<rect x="865" y="515" width="34" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="568" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">NON-PHYS</text>
+<text x="865" y="568" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">정신·경제·재산</text>
+<text x="1220" y="568" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3</text>
+<rect x="865" y="580" width="51" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="633" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">OTHER</text>
+<text x="865" y="633" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">아차사고</text>
+<text x="1220" y="633" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<rect x="865" y="645" width="17" height="10" rx="2" fill="#B8421A"/></svg>

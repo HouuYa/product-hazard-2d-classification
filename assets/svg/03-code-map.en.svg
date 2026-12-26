@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" lang="en"><title>The code map: 50 causes × 16 harms</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566073"/></marker></defs><rect width="1280" height="720" fill="#FFFFFF"/><text x="60" y="74" font-size="36" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">The code map: 50 causes × 16 harms</text>
+<text x="60" y="690" font-size="19" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Read a code like an address: HF.H.ELEC.BAT = cause, hardware, electrical, battery.</text>
+<text x="60" y="135" font-size="28" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Cause (HF)</text>
+<text x="720" y="135" font-size="28" fill="#B8421A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Harm (DT)</text>
+<text x="60" y="178" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">H</text>
+<text x="205" y="178" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">The product itself</text>
+<text x="560" y="178" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">21</text>
+<rect x="205" y="190" width="355" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="252" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">S</text>
+<text x="205" y="252" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Standards and procedures</text>
+<text x="560" y="252" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">10</text>
+<rect x="205" y="264" width="169" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="326" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">M</text>
+<text x="205" y="326" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Management</text>
+<text x="560" y="326" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">5</text>
+<rect x="205" y="338" width="85" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="400" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">E</text>
+<text x="205" y="400" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Environment</text>
+<text x="560" y="400" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3</text>
+<rect x="205" y="412" width="51" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="474" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">L0</text>
+<text x="205" y="474" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">The user</text>
+<text x="560" y="474" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">4</text>
+<rect x="205" y="486" width="68" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="548" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">L1</text>
+<text x="205" y="548" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Others involved</text>
+<text x="560" y="548" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">6</text>
+<rect x="205" y="560" width="101" height="10" rx="2" fill="#1D5CA6"/>
+<text x="60" y="622" font-size="21" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">UNKNOWN</text>
+<text x="205" y="622" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Not identified yet</text>
+<text x="560" y="622" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<rect x="205" y="634" width="17" height="10" rx="2" fill="#1D5CA6"/>
+<text x="720" y="178" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">THERMAL</text>
+<text x="865" y="178" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Fire, burns</text>
+<text x="1220" y="178" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<rect x="865" y="190" width="34" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="243" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">ELECTRIC</text>
+<text x="865" y="243" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Electric shock</text>
+<text x="1220" y="243" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<rect x="865" y="255" width="17" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="308" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">MECHANICAL</text>
+<text x="865" y="308" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Injury, falls</text>
+<text x="1220" y="308" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<rect x="865" y="320" width="34" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="373" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">ASPHYX</text>
+<text x="865" y="373" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Choking, drowning</text>
+<text x="1220" y="373" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3</text>
+<rect x="865" y="385" width="51" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="438" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">CHEMICAL</text>
+<text x="865" y="438" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Poisoning, pollution</text>
+<text x="1220" y="438" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<rect x="865" y="450" width="34" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="503" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">BODY</text>
+<text x="865" y="503" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Death, hearing, sight</text>
+<text x="1220" y="503" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<rect x="865" y="515" width="34" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="568" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">NON-PHYS</text>
+<text x="865" y="568" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Mental, money, property</text>
+<text x="1220" y="568" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3</text>
+<rect x="865" y="580" width="51" height="10" rx="2" fill="#B8421A"/>
+<text x="720" y="633" font-size="21" fill="#B8421A" text-anchor="start" font-weight="700" font-family="ui-monospace,Consolas,Menlo,monospace">OTHER</text>
+<text x="865" y="633" font-size="24" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Near miss</text>
+<text x="1220" y="633" font-size="26" fill="#172033" text-anchor="end" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<rect x="865" y="645" width="17" height="10" rx="2" fill="#B8421A"/></svg>

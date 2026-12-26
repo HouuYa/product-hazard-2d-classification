@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" lang="ko"><title>사고 하나에 질문 두 개</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566073"/></marker></defs><rect width="1280" height="720" fill="#FFFFFF"/><text x="60" y="74" font-size="36" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">사고 하나에 질문 두 개</text>
+<rect x="60" y="120" width="500" height="190" rx="12" fill="#E4EEF9" stroke="#1D5CA6" stroke-width="2"/>
+<text x="310" y="185" font-size="36" fill="#1D5CA6" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">왜 났나?</text>
+<text x="310" y="235" font-size="26" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">원인 (HF)</text>
+<text x="310" y="278" font-size="24" fill="#566073" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">코드 50개</text>
+<rect x="720" y="120" width="500" height="190" rx="12" fill="#FBE9E1" stroke="#B8421A" stroke-width="2"/>
+<text x="970" y="185" font-size="36" fill="#B8421A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">무슨 피해가 났나?</text>
+<text x="970" y="235" font-size="26" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">피해 (DT)</text>
+<text x="970" y="278" font-size="24" fill="#566073" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">코드 16개</text>
+<path d="M575 215 L705 215" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<text x="60" y="363" font-size="22" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">도로에서</text>
+<rect x="60" y="375" width="500" height="100" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<rect x="720" y="375" width="500" height="100" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<path d="M575 425 L705 425" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<text x="310" y="436" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">브레이크 고장</text>
+<text x="970" y="436" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">충돌</text>
+<text x="60" y="518" font-size="22" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">집에서</text>
+<rect x="60" y="530" width="500" height="100" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<rect x="720" y="530" width="500" height="100" rx="12" fill="#FFFFFF" stroke="#CBD3DF" stroke-width="2"/>
+<path d="M575 580 L705 580" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<text x="310" y="576" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">배터리 결함</text>
+<text x="310" y="610" font-size="22" fill="#1D5CA6" text-anchor="middle" font-weight="400" font-family="ui-monospace,Consolas,Menlo,monospace">HF.H.ELEC.BAT</text>
+<text x="970" y="576" font-size="30" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">화재</text>
+<text x="970" y="610" font-size="22" fill="#B8421A" text-anchor="middle" font-weight="400" font-family="ui-monospace,Consolas,Menlo,monospace">DT.THERMAL.FIRE</text></svg>

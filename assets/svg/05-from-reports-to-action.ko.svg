@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" lang="ko"><title>사고 정보를 모아 할 일을 찾는다</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566073"/></marker></defs><rect width="1280" height="720" fill="#FFFFFF"/><text x="60" y="74" font-size="36" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">사고 정보를 모아 할 일을 찾는다</text>
+<text x="60" y="690" font-size="19" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">오른쪽은 분류 결과로 찾을 수 있는 할 일이며, 이미 시행한 조치 목록이 아닙니다.</text>
+<text x="230.0" y="145" font-size="28" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">모은다</text>
+<text x="640.0" y="145" font-size="28" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">분류하고 센다</text>
+<text x="1050.0" y="145" font-size="28" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">고친다</text>
+<rect x="60" y="175" width="340" height="135" rx="12" fill="#F1F4F8" stroke="#172033" stroke-width="2"/>
+<text x="84" y="217" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">해외 리콜정보</text>
+<text x="84" y="289" font-size="21" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">적용</text>
+<path d="M412 242 L488 242" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="335" width="340" height="135" rx="12" fill="#F1F4F8" stroke="#172033" stroke-width="2"/>
+<text x="84" y="377" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">SNS 등 소비자</text>
+<text x="84" y="409" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">사고징후</text>
+<text x="84" y="449" font-size="21" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">적용</text>
+<path d="M412 402 L488 402" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="495" width="340" height="135" rx="12" fill="#FFFFFF" stroke="#566073" stroke-width="2" stroke-dasharray="8 7"/>
+<text x="84" y="537" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">AI 콜센터</text>
+<text x="84" y="569" font-size="24" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">접수 사고</text>
+<text x="84" y="609" font-size="21" fill="#566073" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">예정</text>
+<path d="M412 562 L488 562" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="500" y="175" width="280" height="455" rx="12" fill="#FFFFFF" stroke="#172033" stroke-width="2"/>
+<rect x="530" y="205" width="220" height="100" rx="12" fill="#E4EEF9" stroke="#1D5CA6" stroke-width="2"/>
+<text x="640" y="265" font-size="30" fill="#1D5CA6" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">원인</text>
+<text x="640" y="350" font-size="40" fill="#172033" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">×</text>
+<rect x="530" y="375" width="220" height="100" rx="12" fill="#FBE9E1" stroke="#B8421A" stroke-width="2"/>
+<text x="640" y="435" font-size="30" fill="#B8421A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">피해</text>
+<text x="640" y="535" font-size="23" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">어떤 원인이</text>
+<text x="640" y="566" font-size="23" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">어떤 피해로,</text>
+<text x="640" y="597" font-size="23" fill="#172033" text-anchor="middle" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">얼마나 자주?</text>
+<rect x="880" y="175" width="340" height="98" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="1050" y="233" font-size="23" fill="#25694A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">제품을 고친다</text>
+<path d="M792 224 L868 224" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="880" y="294" width="340" height="98" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="1050" y="352" font-size="23" fill="#25694A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">안전기준을 만들거나 고친다</text>
+<path d="M792 343 L868 343" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="880" y="413" width="340" height="98" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="1050" y="471" font-size="23" fill="#25694A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">경고와 설명을 고친다</text>
+<path d="M792 462 L868 462" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<rect x="880" y="532" width="340" height="98" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="1050" y="590" font-size="23" fill="#25694A" text-anchor="middle" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">불법제품을 막는다</text>
+<path d="M792 581 L868 581" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/></svg>

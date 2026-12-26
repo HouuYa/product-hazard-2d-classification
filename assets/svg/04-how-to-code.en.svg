@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" lang="en"><title>How to code an accident</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566073"/></marker></defs><rect width="1280" height="720" fill="#FFFFFF"/><text x="60" y="74" font-size="36" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">How to code an accident</text>
+<rect x="60" y="130" width="340" height="190" rx="12" fill="#F1F4F8" stroke="#172033" stroke-width="2"/>
+<text x="84" y="178" font-size="28" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">1</text>
+<text x="116" y="177" font-size="25" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Read the report</text>
+<text x="84" y="234" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">What happened,</text>
+<text x="84" y="264" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">to whom, with what</text>
+<rect x="460" y="130" width="340" height="190" rx="12" fill="#E4EEF9" stroke="#1D5CA6" stroke-width="2"/>
+<text x="484" y="178" font-size="28" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">2</text>
+<text x="516" y="177" font-size="25" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Choose the cause</text>
+<text x="484" y="234" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">One main cause, in the order</text>
+<text x="484" y="264" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">H, S, M, E, then L0 or L1</text>
+<rect x="860" y="420" width="340" height="190" rx="12" fill="#FBE9E1" stroke="#B8421A" stroke-width="2"/>
+<text x="884" y="468" font-size="28" fill="#B8421A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">4</text>
+<text x="916" y="467" font-size="25" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Choose the harm</text>
+<text x="884" y="524" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">The most severe one</text>
+<text x="884" y="554" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">is the main harm</text>
+<rect x="460" y="420" width="340" height="190" rx="12" fill="#FBE9E1" stroke="#B8421A" stroke-width="2"/>
+<text x="484" y="468" font-size="28" fill="#B8421A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">5</text>
+<text x="516" y="467" font-size="25" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Rate severity, 0 to 5</text>
+<text x="484" y="524" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">The worst case that could</text>
+<text x="484" y="554" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">reasonably be foreseen</text>
+<rect x="60" y="420" width="340" height="190" rx="12" fill="#E3F2EA" stroke="#25694A" stroke-width="2"/>
+<text x="84" y="468" font-size="28" fill="#25694A" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">6</text>
+<text x="116" y="467" font-size="25" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">A person approves</text>
+<text x="84" y="524" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">AI may suggest a code,</text>
+<text x="84" y="554" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">but must give a reason</text>
+<rect x="860" y="130" width="340" height="190" rx="12" fill="#FFFFFF" stroke="#1D5CA6" stroke-width="2" stroke-dasharray="8 7"/>
+<text x="884" y="178" font-size="28" fill="#1D5CA6" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">3</text>
+<text x="916" y="177" font-size="25" fill="#172033" text-anchor="start" font-weight="700" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Is it a person code?</text>
+<text x="884" y="234" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Then add a management</text>
+<text x="884" y="264" font-size="22" fill="#172033" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">code (HF.M) beside it</text>
+<path d="M408 225 L452 225" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<path d="M808 225 L852 225" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<path d="M1030 328 L1030 412" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<path d="M852 515 L808 515" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<path d="M452 515 L408 515" fill="none" stroke="#566073" stroke-width="3" marker-end="url(#a)"/>
+<text x="60" y="665" font-size="22" fill="#566073" text-anchor="start" font-weight="400" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Arial,sans-serif">Step 3 is why an investigation never ends at “the user was careless”.</text></svg>

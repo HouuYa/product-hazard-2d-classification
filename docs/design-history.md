@@ -15,6 +15,8 @@ The left side is a cause. The right side is a harm. Putting both in one list mak
 
 ## Version by version
 
+<img src="../assets/png/08-history.en.png" alt="Cause codes grew from 17 in version 0.2 to 50 in version 0.9.7" width="100%">
+
 | Version | Date | What changed | Why |
 |---|---|---|---|
 | Notes | Dec 2025 | Cause and harm separated as concepts | Existing lists mixed them |
