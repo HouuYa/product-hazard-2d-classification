@@ -4,7 +4,7 @@ What is wrong, what is missing, and what comes next. Kept public on purpose: a s
 
 ## Known errors in the v0.9.7 specification
 
-Found by checking the text against its sources. The code tables are not affected.
+Found by checking the text against its sources. The code tables are not affected. The full list, with the planned wording, is in the [plan for v0.9.8](v0.9.8-plan.md).
 
 | In v0.9.7 | Correct |
 |---|---|

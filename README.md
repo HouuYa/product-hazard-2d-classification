@@ -100,6 +100,7 @@ It builds on published work rather than starting from zero: the M-SHEL analysis 
 | [docs/open-questions.md](docs/open-questions.md) | Known errors, gaps and next steps |
 | [docs/story.md](docs/story.md) | Running order and script for slides, a video or a web page |
 | [assets/](assets) | Eight figures, 16:9, SVG and PNG, English and Korean |
+| [docs/v0.9.8-plan.md](docs/v0.9.8-plan.md) | What the next version will correct |
 | [data/](data) | Both code tables as CSV, English and Korean |
 | [examples/](examples) | Public recalls coded as a test |
 | `python scripts/validate.py` | Checks the tables and the examples |
@@ -111,4 +112,4 @@ Can you find an accident that does not fit? [Open an issue](../../issues). That 
 - The Korean names and definitions are the source text. The English is a working translation.
 - The full Korean specification is [v0.9.7 in the companion project](https://github.com/HouuYa/kc-regulation-based-product-hazard-analysis/blob/main/codebook/%EC%A0%9C%ED%92%88_%EC%9C%84%ED%95%B4%EC%9A%94%EC%9D%B8_%EB%B6%84%EB%A5%98%EC%B2%B4%EA%B3%84_%EC%A0%95%EB%A6%BD_PDR_v0_9_7.md). Its known errors are listed in [open questions](docs/open-questions.md).
 - This is a personal repository by Seungho Bae. It is not an official publication of the Korean Agency for Technology and Standards or the Korean government.
-- No licence has been chosen yet, so please ask before reusing the material.
+- Licence: [CC BY 4.0](LICENSE). You may use, change and share the material, also commercially, if you credit "Seungho Bae, Product Hazard 2D Classification (PHICS)", link to this repository and say what you changed. The standards and regulations cited here belong to their own publishers.

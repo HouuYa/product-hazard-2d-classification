@@ -100,6 +100,7 @@ OECD도 [소비자제품안전 권고](https://legalinstruments.oecd.org/en/inst
 | [docs/open-questions.md](docs/open-questions.md) | 알려진 오류, 빈칸, 다음 할 일(영문) |
 | [docs/story_KO.md](docs/story_KO.md) | 발표·영상·홈페이지용 이야기 순서와 대본 |
 | [assets/](assets) | 그림 8장(16:9, SVG·PNG, 한국어·영어) |
+| [docs/v0.9.8-plan_KO.md](docs/v0.9.8-plan_KO.md) | 다음 버전에서 고칠 내용 |
 | [data/](data) | 코드표 CSV(한국어·영어) |
 | [examples/](examples) | 공개 리콜에 시험 적용한 결과 |
 | `python scripts/validate.py` | 코드표와 사례 검사 |
@@ -111,4 +112,4 @@ OECD도 [소비자제품안전 권고](https://legalinstruments.oecd.org/en/inst
 - 한국어 이름과 정의가 원문이고, 영어는 작업용 번역입니다.
 - 전체 규격서는 [관련 프로젝트의 v0.9.7](https://github.com/HouuYa/kc-regulation-based-product-hazard-analysis/blob/main/codebook/%EC%A0%9C%ED%92%88_%EC%9C%84%ED%95%B4%EC%9A%94%EC%9D%B8_%EB%B6%84%EB%A5%98%EC%B2%B4%EA%B3%84_%EC%A0%95%EB%A6%BD_PDR_v0_9_7.md)에 있습니다. 알려진 오류는 [open-questions.md](docs/open-questions.md)에 적었습니다.
 - 배승호 개인 저장소이며, 국가기술표준원이나 대한민국 정부의 공식 간행물이 아닙니다.
-- 이용 조건(라이선스)은 아직 정하지 않았습니다. 재사용하기 전에 문의해 주세요.
+- 이용 조건은 [CC BY 4.0](LICENSE)입니다. "배승호, 제품 위해 2차원 분류(PHICS)"라고 출처를 밝히고 이 저장소의 링크와 바꾼 내용을 적으면 상업적 용도로도 쓰고 고치고 나눌 수 있습니다. 여기에 인용한 표준과 법령의 권리는 각 발행 기관에 있습니다.

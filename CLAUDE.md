@@ -19,6 +19,7 @@ bash scripts/export_png.sh        # SVG를 PNG로 내보내기 (Chrome, npm 필�
 | 코드 | `data/*.csv` | README의 개수, 그림 |
 | 분류 규칙 | `docs/coding-rules.md` | README, 그림 04 |
 | 설계 이유와 출처 | `docs/design-history*.md` | README의 결정 표 |
+| 다음 버전에서 고칠 내용 | `docs/v0.9.8-plan*.md` | `docs/open-questions.md` |
 | 발표·영상 대본 | `docs/story*.md` | |
 | 그림 | `scripts/build_figures.py` | `assets/`는 직접 고치지 않음 |
 
@@ -44,7 +45,7 @@ bash scripts/export_png.sh        # SVG를 PNG로 내보내기 (Chrome, npm 필�
 
 - ISO 표준, METI 핸드북 같은 저작물의 파일과 긴 본문. 서지정보와 짧은 요약만 씁니다.
 - 비공개 자료, 내부 문서 이름, 개인정보.
-- 라이선스는 정해지지 않았습니다. 임의로 추가하지 않습니다.
+- 이 저장소의 라이선스는 CC BY 4.0입니다. 조건이 맞지 않는 남의 자료를 섞지 않습니다.
 
 ## 글쓰기
 
