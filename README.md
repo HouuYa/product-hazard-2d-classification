@@ -69,6 +69,8 @@ Harm   DT.THERMAL.FIRE    fire or explosion         (primary)
 
 The aim is a common language, so that an accident recorded in Seoul, Tokyo or Brussels can be compared. **This is a goal. The system has not been submitted to or adopted by any standards body.**
 
+The need is already on record. In its [Recommendation on Consumer Product Safety](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0459), the OECD encourages countries to work together on a global injury data taxonomy.
+
 It builds on published work rather than starting from zero: the M-SHEL analysis in ISO 5665:2024, Japan's METI risk assessment handbook, EU and UK risk assessment methods, and ISO 12100. [How the design got here](docs/design-history.md) shows what was taken from each, what was tried and dropped, and why.
 
 ## Find your way around

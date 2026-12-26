@@ -8,7 +8,7 @@ Found by checking the text against its sources. The code tables are not affected
 
 | In v0.9.7 | Correct |
 |---|---|
-| "Hazard factor" and "harm type" are quoted as definitions from ISO 5665, 3.4 and 3.5 | Those clauses define *consumer incident* and *consumer incident investigation*. The two terms are this project's own |
+| "Hazard factor" and "harm type" are quoted as definitions from ISO 5665, 3.4 and 3.5 | Those clauses define *consumer incident* and *consumer incident investigation*. The two terms are this project's own, built on *causal factor* (3.1), *underlying factor* (3.17) and *harm* (3.8) |
 | The 0 to 5 severity scale is attributed to ISO 5665 | We found no such scale in that standard. The scale is this project's own |
 | "M-SHELL" | ISO 5665 writes *M-SHEL* |
 | (EU) 2024/3173 is called an implementing regulation | It is a Commission **delegated** regulation |
@@ -26,6 +26,8 @@ Coding [20 public US recalls](../examples/public_recalls.csv) gave 11 that fit, 
 - Pressure burst: a carbonation bottle that explodes
 - Button cells within a child's reach, now coded only as a "small part"
 
+Most of these appear in the hazard table of the EU guidelines (EU) 2019/417, and several were in the first working notes of December 2025 but were not carried into the codes. The same notes also listed gaps that trap a body part, moving or flying parts, thin plastic film, expanding materials, noise and light.
+
 **Harms with no good code**
 
 - Internal injury from swallowed magnets or batteries. Choking does not describe it
@@ -37,6 +39,8 @@ Coding [20 public US recalls](../examples/public_recalls.csv) gave 11 that fit, 
 - A fall or tip-over is capped at 3, but tip-overs can kill children.
 - Several harms that can kill, such as electric shock and poisoning, are capped at 4, while fire reaches 5. The rule for the caps needs to be stated or changed.
 - Psychological harm needs its own severity criteria.
+- Property damage is capped at 2, so damage to a whole building cannot be shown.
+- Strangulation is capped at 5 in one table of the specification and at 4 in another.
 - Guidance is needed on severity by body part.
 
 ## Before any standards proposal
